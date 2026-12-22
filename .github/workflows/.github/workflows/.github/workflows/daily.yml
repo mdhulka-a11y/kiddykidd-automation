@@ -1,0 +1,17 @@
+
+name: KiddyKidd Cloud Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 10 * * *'
+
+jobs:
+  cloud-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start automation
+        run: |
+          echo "KiddyKidd Cloud is running!"
+          echo "Automation date: $(date -u)"
+          echo "Next step: Video production setup"
